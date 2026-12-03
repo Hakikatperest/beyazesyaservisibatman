@@ -6,6 +6,7 @@
 ⛔ Kök dizindeki HTML dosyalarını ELLE DÜZENLEME — bu betik hepsini yeniden yazar.
 """
 import os, re, json, html, hashlib, shutil, struct, sys
+from w4_imza import imza_ic as _w4_ic, imza_tam as _w4_tam  # Web4Medya imzası tek kaynak
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import data as D
@@ -532,8 +533,7 @@ ve derin dondurucu onarımı. Sekiz yılı aşkın saha tecrübesi, 1 yıl parç
 <a href="/#ucretler">Ücretler</a><a href="/sitemap.xml">Site Haritası</a>
 </nav>
 </div>
-<div class="w4"><span class="w4-bag"><span class="w4-etiket">Web Tasarım:</span><a class="w4-ad"
- href="https://www.web4medya.com/" target="_blank" rel="noopener">Web<span class="w4-d">4</span>Medya</a></span></div>
+<div class="w4">{_w4_ic('', False)}</div>
 </div></footer>
 <div class="mobil-cubuk">
 <a class="dg dg-wa" href="{WA_LINK}" rel="noopener" target="_blank">{IKON['wa']}WhatsApp</a>
